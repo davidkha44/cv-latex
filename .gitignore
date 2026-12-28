@@ -1,0 +1,12 @@
+# Fichiers générés par la compilation LaTeX
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.synctex(busy)
+
+# Coordonnées personnelles, et PDF qui les contiennent
+coordonnees.tex
+*.pdf
